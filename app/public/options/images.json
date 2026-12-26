@@ -1,0 +1,32 @@
+{
+  "option.mode.1": {
+    "src": "/options/mode-competitive.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.mode.2": {
+    "src": "/options/mode-cooperative.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.mode.3": {
+    "src": "/options/mode-ball-trap.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.difficulty.1": {
+    "src": "/options/difficulty-easy.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.difficulty.2": {
+    "src": "/options/difficulty-medium.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.difficulty.3": {
+    "src": "/options/difficulty-hard.webp",
+    "width": 800,
+    "height": 450
+  }
+}
